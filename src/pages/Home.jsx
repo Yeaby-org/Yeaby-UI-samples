@@ -1,0 +1,61 @@
+import { Link } from 'react-router-dom';
+
+function Home() {
+  return (
+    <div style={{
+      minHeight: '100vh',
+      padding: '2rem',
+      backgroundColor: '#f5f5f7',
+      fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
+    }}>
+      <header style={{ marginBottom: '4rem', textAlign: 'center' }}>
+        <h1 style={{ fontSize: '3rem', fontWeight: '800', color: '#1d1d1f', marginBottom: '1rem' }}>
+          UI 參考
+        </h1>
+        <p style={{ fontSize: '1.2rem', color: '#86868b', maxWidth: '600px', margin: '0 auto' }}>
+          展示不同的 UI 設計
+        </p>
+      </header>
+
+      <main style={{
+        maxWidth: '1200px',
+        margin: '0 auto',
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))',
+        gap: '2rem'
+      }}>
+        <Link to="/projects/yeaby" style={{ textDecoration: 'none' }}>
+          <div style={{
+            background: 'white',
+            borderRadius: '20px',
+            overflow: 'hidden',
+            boxShadow: '0 4px 20px rgba(0,0,0,0.05)',
+            transition: 'transform 0.3s ease, box-shadow 0.3s ease',
+            cursor: 'pointer'
+          }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.transform = 'translateY(-5px)';
+              e.currentTarget.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.transform = 'translateY(0)';
+              e.currentTarget.style.boxShadow = '0 4px 20px rgba(0,0,0,0.05)';
+            }}
+          >
+            <div style={{ height: '200px', background: 'linear-gradient(135deg, #FF9A9E 0%, #FECFEF 99%, #FECFEF 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <span style={{ fontSize: '4rem' }}>🐕</span>
+            </div>
+            <div style={{ padding: '1.5rem' }}>
+              <h2 style={{ margin: '0 0 0.5rem 0', color: '#1d1d1f', fontSize: '1.5rem' }}>Yeaby</h2>
+              <p style={{ margin: '0', color: '#86868b', lineHeight: '1.5' }}>
+                A peaceful, informational resource about dogs. Explore breeds, care tips, and more.
+              </p>
+            </div>
+          </div>
+        </Link>
+      </main>
+    </div>
+  );
+}
+
+export default Home;
