@@ -46,9 +46,38 @@ function Home() {
               <span style={{ fontSize: '4rem' }}>🐕</span>
             </div>
             <div style={{ padding: '1.5rem' }}>
-              <h2 style={{ margin: '0 0 0.5rem 0', color: '#1d1d1f', fontSize: '1.5rem' }}>Yeaby</h2>
+              <h2 style={{ margin: '0 0 0.5rem 0', color: '#1d1d1f', fontSize: '1.5rem' }}>寵物之家</h2>
               <p style={{ margin: '0', color: '#86868b', lineHeight: '1.5' }}>
-                A peaceful, informational resource about dogs. Explore breeds, care tips, and more.
+                一個關於狗狗的平靜資訊資源。探索品種、照護技巧等。
+              </p>
+            </div>
+          </div>
+        </Link>
+        <Link to="/projects/shopcart" style={{ textDecoration: 'none' }}>
+          <div style={{
+            background: 'white',
+            borderRadius: '20px',
+            overflow: 'hidden',
+            boxShadow: '0 4px 20px rgba(0,0,0,0.05)',
+            transition: 'transform 0.3s ease, box-shadow 0.3s ease',
+            cursor: 'pointer'
+          }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.transform = 'translateY(-5px)';
+              e.currentTarget.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.transform = 'translateY(0)';
+              e.currentTarget.style.boxShadow = '0 4px 20px rgba(0,0,0,0.05)';
+            }}
+          >
+            <div style={{ height: '200px', background: '#dcfce7', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <span style={{ fontSize: '4rem' }}>🛒</span>
+            </div>
+            <div style={{ padding: '1.5rem' }}>
+              <h2 style={{ margin: '0 0 0.5rem 0', color: '#1d1d1f', fontSize: '1.5rem' }}>電商</h2>
+              <p style={{ margin: '0', color: '#86868b', lineHeight: '1.5' }}>
+                清新綠色風格的電子商務介面示範。包含商品列表與篩選功能。
               </p>
             </div>
           </div>

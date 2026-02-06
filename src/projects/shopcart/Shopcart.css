@@ -1,0 +1,53 @@
+/* Shopcart Global Styles Scoped to .shopcart-app */
+.shopcart-app {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #333;
+  background-color: #fff;
+  min-height: 100vh;
+  --primary-green: #003d29;
+  --accent-green: #0a4f38;
+  --light-bg: #fffbf7; /* Creamy background from reference */
+  --price-color: #4a4a4a;
+}
+
+.shopcart-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.shopcart-content-title h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: #111;
+}
+
+/* Button Utilities */
+.sc-btn {
+    padding: 0.6rem 1.2rem;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.sc-btn-primary {
+    background-color: var(--primary-green);
+    color: white;
+}
+
+.sc-btn-primary:hover {
+    background-color: var(--accent-green);
+}
+
+.sc-btn-outline {
+    background-color: transparent;
+    border: 1px solid #ddd;
+    color: #333;
+}
+
+.sc-btn-outline:hover {
+    border-color: #aaa;
+}
