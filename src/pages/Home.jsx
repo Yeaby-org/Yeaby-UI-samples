@@ -82,6 +82,35 @@ function Home() {
             </div>
           </div>
         </Link>
+        <Link to="/projects/company" style={{ textDecoration: 'none' }}>
+          <div style={{
+            background: 'white',
+            borderRadius: '20px',
+            overflow: 'hidden',
+            boxShadow: '0 4px 20px rgba(0,0,0,0.05)',
+            transition: 'transform 0.3s ease, box-shadow 0.3s ease',
+            cursor: 'pointer'
+          }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.transform = 'translateY(-5px)';
+              e.currentTarget.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.transform = 'translateY(0)';
+              e.currentTarget.style.boxShadow = '0 4px 20px rgba(0,0,0,0.05)';
+            }}
+          >
+            <div style={{ height: '200px', background: 'linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+              <span style={{ fontSize: '4rem' }}>🏢</span>
+            </div>
+            <div style={{ padding: '1.5rem' }}>
+              <h2 style={{ margin: '0 0 0.5rem 0', color: '#1d1d1f', fontSize: '1.5rem' }}>專業形象官網</h2>
+              <p style={{ margin: '0', color: '#86868b', lineHeight: '1.5' }}>
+                展示 5 人菁英技術團隊的企業官網。包含專業團隊介紹與服務項目。
+              </p>
+            </div>
+          </div>
+        </Link>
       </main>
     </div>
   );
